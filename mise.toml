@@ -1,0 +1,2 @@
+[tasks.ruler]
+run = "bunx --bun @intellectronica/ruler apply"

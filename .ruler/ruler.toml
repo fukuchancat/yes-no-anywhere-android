@@ -1,0 +1,6 @@
+[gitignore]
+enabled = false
+
+[mcp_servers.mobile-mcp]
+command = "bunx"
+args = ["--bun", "@mobilenext/mobile-mcp@latest"]

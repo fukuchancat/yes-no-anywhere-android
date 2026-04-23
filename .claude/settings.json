@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --project ../yes-no-anywhere-py yes-no-anywhere hook",
+            "timeout": 3600,
+            "statusMessage": "Waiting for remote approval..."
+          }
+        ]
+      }
+    ]
+  }
+}
